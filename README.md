@@ -1,34 +1,58 @@
-<h1 align="center">Hi 👋, I'm Hasan Kökçe</h1>
-<h3 align="center">Technology Content Creator | Simplifying Tech, Visual Storytelling & Digital Trends 🎬🚀</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=hasankokce&label=Profile%20views&color=0e75b6&style=flat" alt="hasankokce" /> </p>
+# Hi 👋, I'm Hasan Kökçe
 
-- 🔭 I’m currently working on **Creating educational tech videos, gear reviews, and engaging digital guides.**
+### Technology Content Creator · Digital Product Builder · Visual Storyteller
 
-- 🌱 I’m currently learning **Advanced visual production workflows, AI-assisted media tools, and short-form storytelling.**
+I simplify complex technology and turn it into useful, visual and engaging digital experiences.
 
-- 👯 I’m looking to collaborate on **Tech brand campaigns, creator collaborations, and open-source documentation.**
+<br>
 
-- 🤝 I’m looking for help with **Reaching wider audiences and exploring innovative media tech.**
+[![Instagram](https://img.shields.io/badge/Instagram-iamhasankokce-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/iamhasankokce)
+[![YouTube](https://img.shields.io/badge/YouTube-iamhasankokce-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/c/iamhasankokce)
+[![X](https://img.shields.io/badge/X-iamhasankokce-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/iamhasankokce)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Hasan%20Kökçe-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hasankokce)
 
-- 💬 Ask me about **Tech Trends, Cameras & Gear, Content Strategy, Prompt Crafting, and UI/UX Design.**
+<br>
 
-- 📫 How to reach me **hasankokceinfo@gmail.com**
+[![Email](https://img.shields.io/badge/Email-hasankokceinfo%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:hasankokceinfo@gmail.com)
+![Profile Views](https://komarev.com/ghpvc/?username=hasankokce&label=Profile%20Views&color=0e75b6&style=flat-square)
 
-- ⚡ Fun fact **I turn complex technology concepts into simple, aesthetically pleasing stories ☕🎥**
+</div>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/iamhasankokce" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="iamhasankokce" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/hasankokce" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="hasankokce" height="30" width="40" /></a>
-<a href="https://instagram.com/iamhasankokce" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="iamhasankokce" height="30" width="40" /></a>
-<a href="https://dribbble.com/hasankokce.com" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/dribbble.svg" alt="hasankokce.com" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/iamhasankokce" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="iamhasankokce" height="30" width="40" /></a>
-</p>
+---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://ifttt.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/ifttt/ifttt-ar21.svg" alt="ifttt" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://zapier.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/zapier/zapier-icon.svg" alt="zapier" width="40" height="40"/> </a> </p>
+## 👋 About Me
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=hasankokce&show_icons=true&locale=en&layout=compact" alt="hasankokce" /></p>
+I'm **Hasan Kökçe**, a technology content creator focused on making technology easier to understand, use and enjoy.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=hasankokce&show_icons=true&locale=en" alt="hasankokce" /></p>
+My work sits at the intersection of **technology, content creation, artificial intelligence, design and digital products**.
+
+I create educational technology content, experiment with emerging tools and build digital experiences designed around **simplicity, usefulness and great user experience**.
+
+I'm especially interested in how **AI, visual storytelling and thoughtful product design** can turn complicated ideas into simple experiences.
+
+---
+
+## ⚡ What I Do
+
+- 🎬 **Technology Content** — Tutorials, digital guides, tech tips and short-form educational videos.
+- 🤖 **Artificial Intelligence** — AI tools, prompt engineering, AI-powered workflows and emerging technologies.
+- 📱 **Digital Products** — Turning ideas into mobile applications, tools and digital experiences.
+- 🎨 **UI / UX Design** — Clean, functional and user-focused interface design.
+- 📷 **Creator Technology** — Cameras, creator gear, production workflows and visual storytelling.
+- 🧠 **Content Strategy** — Transforming complex subjects into simple and engaging stories.
+
+---
+
+## 🚀 Currently Exploring
+
+```text
+AI-Powered Applications
+Mobile Product Experiences
+Content Creation Workflows
+Creative Automation
+Visual Storytelling
+Prompt Engineering
+UI / UX Systems
+Creator Tools
