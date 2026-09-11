@@ -1,58 +1,115 @@
 <div align="center">
 
-# Hi 👋, I'm Hasan Kökçe
+# Hasan Kökçe
 
-### Technology Content Creator · Digital Product Builder · Visual Storyteller
+**Technology Content Creator · Digital Products · AI · Visual Storytelling**
 
-I simplify complex technology and turn it into useful, visual and engaging digital experiences.
-
-<br>
-
-[![Instagram](https://img.shields.io/badge/Instagram-iamhasankokce-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/iamhasankokce)
-[![YouTube](https://img.shields.io/badge/YouTube-iamhasankokce-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/c/iamhasankokce)
-[![X](https://img.shields.io/badge/X-iamhasankokce-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/iamhasankokce)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Hasan%20Kökçe-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hasankokce)
+I create content and digital experiences that make technology easier to understand.
 
 <br>
 
-[![Email](https://img.shields.io/badge/Email-hasankokceinfo%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:hasankokceinfo@gmail.com)
-![Profile Views](https://komarev.com/ghpvc/?username=hasankokce&label=Profile%20Views&color=0e75b6&style=flat-square)
+<a href="https://instagram.com/iamhasankokce">Instagram</a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="https://www.youtube.com/c/iamhasankokce">YouTube</a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="https://x.com/iamhasankokce">X</a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="https://linkedin.com/in/hasankokce">LinkedIn</a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="mailto:hasankokceinfo@gmail.com">Email</a>
 
 </div>
 
----
-
-## 👋 About Me
-
-I'm **Hasan Kökçe**, a technology content creator focused on making technology easier to understand, use and enjoy.
-
-My work sits at the intersection of **technology, content creation, artificial intelligence, design and digital products**.
-
-I create educational technology content, experiment with emerging tools and build digital experiences designed around **simplicity, usefulness and great user experience**.
-
-I'm especially interested in how **AI, visual storytelling and thoughtful product design** can turn complicated ideas into simple experiences.
+<br>
 
 ---
 
-## ⚡ What I Do
+### About
 
-- 🎬 **Technology Content** — Tutorials, digital guides, tech tips and short-form educational videos.
-- 🤖 **Artificial Intelligence** — AI tools, prompt engineering, AI-powered workflows and emerging technologies.
-- 📱 **Digital Products** — Turning ideas into mobile applications, tools and digital experiences.
-- 🎨 **UI / UX Design** — Clean, functional and user-focused interface design.
-- 📷 **Creator Technology** — Cameras, creator gear, production workflows and visual storytelling.
-- 🧠 **Content Strategy** — Transforming complex subjects into simple and engaging stories.
+I'm Hasan Kökçe, a technology content creator working at the intersection of **technology, artificial intelligence, digital products and visual storytelling**.
+
+I focus on turning complex technologies into clear, useful and visually engaging experiences.
+
+My work includes technology education, short-form content, AI-assisted creative workflows, digital product development and interface design.
 
 ---
 
-## 🚀 Currently Exploring
+### Focus
 
-```text
-AI-Powered Applications
-Mobile Product Experiences
-Content Creation Workflows
-Creative Automation
-Visual Storytelling
-Prompt Engineering
-UI / UX Systems
-Creator Tools
+**Technology Content**  
+Educational videos, digital guides and practical technology experiences.
+
+**Artificial Intelligence**  
+AI tools, prompt design, creative workflows and AI-powered products.
+
+**Digital Products**  
+Mobile applications, product concepts and user-focused digital experiences.
+
+**Visual Storytelling**  
+Content systems, visual communication and creator workflows.
+
+**UI / UX**  
+Simple, functional and intentional interfaces.
+
+---
+
+### Tools
+
+#### Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,nextjs,python,tailwind,firebase&theme=dark" />
+</p>
+
+#### Design
+
+<p>
+  <img src="https://skillicons.dev/icons?i=figma,photoshop,illustrator,blender&theme=dark" />
+</p>
+
+#### Workflow
+
+<p>
+  <img src="https://img.shields.io/badge/AI-111111?style=flat-square&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Zapier-111111?style=flat-square&logo=zapier&logoColor=white" />
+  <img src="https://img.shields.io/badge/IFTTT-111111?style=flat-square&logo=ifttt&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-111111?style=flat-square&logo=github&logoColor=white" />
+</p>
+
+---
+
+### Interests
+
+`Artificial Intelligence`
+&nbsp;&nbsp;
+`Consumer Technology`
+&nbsp;&nbsp;
+`Digital Products`
+&nbsp;&nbsp;
+`Creator Tools`
+
+`Mobile Apps`
+&nbsp;&nbsp;
+`Visual Storytelling`
+&nbsp;&nbsp;
+`UI / UX`
+&nbsp;&nbsp;
+`Automation`
+
+---
+
+### Contact
+
+For collaborations, technology projects and brand partnerships:
+
+**hasankokceinfo@gmail.com**
+
+<br>
+
+<div align="center">
+
+<sub>
+Technology · Content · AI · Digital Products
+</sub>
+
+</div>
